@@ -1,0 +1,20 @@
+[
+  {
+    "id": 0,
+    "name": "Mai Loan",
+    "voice_key": "mai_loan",
+    "gender": "Female",
+    "style": "Audiobook / Storytelling",
+    "description": "Giọng nữ truyền cảm, dịu dàng, phát âm chuẩn ngữ điệu, rất phù hợp cho đọc tiểu thuyết và truyện dài.",
+    "sample_rate": 24000
+  },
+  {
+    "id": 1,
+    "name": "Đức Duy",
+    "voice_key": "duc_duy",
+    "gender": "Male",
+    "style": "Audiobook / Narration",
+    "description": "Giọng nam trầm ấm, chững chạc, phát âm rõ ràng, phù hợp cho sách kinh doanh, kỹ năng và tin tức.",
+    "sample_rate": 24000
+  }
+]

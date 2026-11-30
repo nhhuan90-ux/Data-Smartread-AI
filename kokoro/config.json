@@ -1,0 +1,50 @@
+{
+  "model_name": "Kokoro-Vietnamese-Lite-Audiobook",
+  "version": "1.0.0",
+  "architecture": "Paradee-v1.1-INT8-Distilled",
+  "file_name": "paradee_int8.onnx",
+  "file_size_bytes": 9205123,
+  "sample_rate": 24000,
+  "hop_length": 600,
+  "n_voices": 2,
+  "execution_speed": "~60x Real-time (RTF ~0.016 on standard CPU)",
+  "inputs": [
+    {
+      "name": "input_ids",
+      "type": "int64",
+      "shape": [1, "tokens"],
+      "description": "Token IDs của chuỗi âm vị tiếng Việt (Frontend g2p)"
+    },
+    {
+      "name": "speed",
+      "type": "float32",
+      "shape": [1],
+      "description": "Tốc độ đọc (1.0 = bình thường, 1.2 = nhanh, 0.9 = chậm)"
+    },
+    {
+      "name": "voice",
+      "type": "int64",
+      "shape": [1],
+      "description": "Chỉ số giọng đọc: 0 (Mai Loan), 1 (Đức Duy)"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "waveform",
+      "type": "float32",
+      "shape": [1, "samples"],
+      "sample_rate": 24000,
+      "description": "Dạng sóng PCM âm thanh đầu ra"
+    },
+    {
+      "name": "durations",
+      "type": "float32",
+      "shape": [1, "tokens"],
+      "description": "Số khung thời lượng (600 samples / frame) cho từng token"
+    }
+  ],
+  "voices": {
+    "0": "Mai Loan (Nữ)",
+    "1": "Đức Duy (Nam)"
+  }
+}

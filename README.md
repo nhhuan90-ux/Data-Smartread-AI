@@ -28,7 +28,14 @@ Dữ liệu mô hình trí tuệ nhân tạo ngoại tuyến (Offline AI Engine 
 - `onnx/unicode_indexer.json`
 - `voice_styles/` (M1 - M5, F1 - F5)
 
-### 3. Gói nén cài đặt ngoại tuyến (.zip Data Packs)
+### 3. `kokoro/` - Mô hình Audiobook Siêu Tốc (Kokoro Vietnamese Lite INT8)
+- `paradee_int8.onnx` (~8.8 MB - Mô hình lượng tử hóa INT8 siêu nhẹ, tốc độ ~60x Real-time)
+- `config.json` (Cấu hình I/O mô hình)
+- `voices.json` (Catalog 2 giọng đọc Audiobook: `Voice 0: Mai Loan (Nữ)`, `Voice 1: Đức Duy (Nam)`)
+- `README.md` (Hướng dẫn tích hợp chi tiết vào SmartRead AI)
+
+### 4. Gói nén cài đặt ngoại tuyến (.zip Data Packs)
+- `kokoro_data_pack.zip` (~8.8 MB)
 - `vieneu_data_pack.zip` (~171 MB)
 - `supertonic_data_pack.zip` (~355 MB)
 
