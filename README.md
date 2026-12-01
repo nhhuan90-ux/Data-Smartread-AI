@@ -29,7 +29,7 @@ Dữ liệu mô hình trí tuệ nhân tạo ngoại tuyến (Offline AI Engine 
 - `voice_styles/` (M1 - M5, F1 - F5)
 
 ### 3. `kokoro/` - Mô hình Audiobook Siêu Tốc 4 Giọng (Kokoro Vietnamese Lite FP16)
-- `paradee_fp16.onnx` (~17.6 MB - Hợp nhất 4 giọng trong 1 file duy nhất, FP16 trong trẻo không rè)
+- `paradee_int8.onnx` (~16.8 MiB - Hợp nhất 4 giọng trong 1 file duy nhất, dùng trọng số FP16 trong trẻo không rè, giữ tên `paradee_int8.onnx` để tương thích app SmartRead AI v2.1.53+)
 - `config.json` (Cấu hình I/O mô hình 4 giọng)
 - `voices.json` (Catalog 4 giọng: `0: Mai Loan (Nữ)`, `1: Đức Duy (Nam)`, `2: Diễm Trinh (Nữ)`, `3: Thành Đạt (Nam)`)
 - `README.md` (Hướng dẫn tích hợp chi tiết vào SmartRead AI)

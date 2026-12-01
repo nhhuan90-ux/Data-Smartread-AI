@@ -2,7 +2,7 @@
   "model_name": "Kokoro-Vietnamese-Lite-Audiobook-4V",
   "version": "2.1.0",
   "architecture": "Paradee-v1.1-FP16-Distilled",
-  "file_name": "paradee_fp16.onnx",
+  "file_name": "paradee_int8.onnx",
   "file_size_bytes": 17612769,
   "sample_rate": 24000,
   "hop_length": 600,

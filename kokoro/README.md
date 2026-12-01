@@ -16,7 +16,7 @@ Sử dụng trọng số **FP16** giúp loại bỏ hoàn toàn hiện tượng 
 
 | Tiêu chí | Thông số |
 | :--- | :--- |
-| **Kích thước file ONNX** | **17.61 MB** (`paradee_fp16.onnx`) |
+| **Kích thước file ONNX** | **16.8 MiB (17.61 MB)** (`paradee_int8.onnx` — chứa trọng số FP16) |
 | **Số lượng giọng đọc** | **4 giọng** (`0`: Mai Loan, `1`: Đức Duy, `2`: Diễm Trinh, `3`: Thành Đạt) |
 | **Định dạng trọng số** | FP16 (giải mã về FP32 khi nạp, không mất chất lượng âm thanh) |
 | **Tần số lấy mẫu** | 24,000 Hz (24 kHz) Mono |
@@ -32,7 +32,7 @@ Sử dụng trọng số **FP16** giúp loại bỏ hoàn toàn hiện tượng 
 import * as ort from "onnxruntime-web";
 
 // 1. Nạp model duy nhất (chứa đủ 4 giọng)
-const session = await ort.InferenceSession.create("kokoro/paradee_fp16.onnx", {
+const session = await ort.InferenceSession.create("kokoro/paradee_int8.onnx", {
   executionProviders: ["wasm"]
 });
 
