@@ -5,7 +5,7 @@
     "voice_key": "mai_loan",
     "gender": "Female",
     "style": "Audiobook / Storytelling",
-    "description": "Giọng nữ truyền cảm, dịu dàng, phát âm chuẩn ngữ điệu, rất phù hợp cho đọc tiểu thuyết và truyện dài.",
+    "description": "Giọng nữ truyền cảm, dịu dàng, nhịp đọc chậm rãi sâu lắng, rất phù hợp cho đọc tiểu thuyết và truyện dài.",
     "sample_rate": 24000
   },
   {
@@ -15,6 +15,24 @@
     "gender": "Male",
     "style": "Audiobook / Narration",
     "description": "Giọng nam trầm ấm, chững chạc, phát âm rõ ràng, phù hợp cho sách kinh doanh, kỹ năng và tin tức.",
+    "sample_rate": 24000
+  },
+  {
+    "id": 2,
+    "name": "Diễm Trinh",
+    "voice_key": "diem_trinh",
+    "gender": "Female",
+    "style": "Standard / Crisp",
+    "description": "Giọng nữ chuẩn của bản Kokoro-Vietnamese-Lite gốc, phát âm sắc nét, tự nhiên và cân bằng.",
+    "sample_rate": 24000
+  },
+  {
+    "id": 3,
+    "name": "Thành Đạt",
+    "voice_key": "thanh_dat",
+    "gender": "Male",
+    "style": "Deep Audiobook / Novel",
+    "description": "Giọng nam trầm sâu nhất, độ dày và chiều sâu cao, lý tưởng cho tiểu thuyết tự sự và sách văn học.",
     "sample_rate": 24000
   }
 ]
