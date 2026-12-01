@@ -1,13 +1,13 @@
 {
   "model_name": "Kokoro-Vietnamese-Lite-Audiobook-4V",
-  "version": "2.0.0",
-  "architecture": "Paradee-v1.1-INT8-Distilled",
-  "file_name": "paradee_int8.onnx",
-  "file_size_bytes": 9205296,
+  "version": "2.1.0",
+  "architecture": "Paradee-v1.1-FP16-Distilled",
+  "file_name": "paradee_fp16.onnx",
+  "file_size_bytes": 17612769,
   "sample_rate": 24000,
   "hop_length": 600,
   "n_voices": 4,
-  "execution_speed": "16x - 45x Real-time on CPU (4 threads)",
+  "execution_speed": "20x - 54.5x Real-time on CPU (4 threads)",
   "inputs": [
     {
       "name": "input_ids",

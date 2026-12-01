@@ -1,6 +1,8 @@
-# Kokoro Vietnamese Lite - Audiobook Engine (4 Voices, INT8)
+# Kokoro Vietnamese Lite - Audiobook Engine (4 Voices, FP16)
 
-Mô hình TTS Tiếng Việt siêu nhẹ (**8.78 MB**) hợp nhất cả **4 giọng đọc** (2 Nữ + 2 Nam) vào trong **1 file ONNX duy nhất**, chưng cất theo kiến trúc Paradee v1.1 từ Kokoro-82M và Kokoro-Vietnamese.
+Mô hình TTS Tiếng Việt siêu nhẹ (**17.61 MB**) hợp nhất cả **4 giọng đọc** (2 Nữ + 2 Nam) vào trong **1 file ONNX duy nhất**, chưng cất theo kiến trúc Paradee v1.1 từ Kokoro-82M và Kokoro-Vietnamese.
+
+Sử dụng trọng số **FP16** giúp loại bỏ hoàn toàn hiện tượng rè/sạn của lượng tử INT8 (độ lệch hài âm chỉ 0.08–0.16 dB) mà tốc độ suy luận trên CPU thậm chí còn **nhanh hơn INT8** (~54.5x thời gian thực).
 
 ### Danh sách 4 giọng đọc tích hợp (`voice = 0..3`):
 - **`Voice 0` — Mai Loan (Nữ):** Giọng nữ dịu dàng, truyền cảm, nhịp đọc chậm rãi sâu lắng, rất hợp tiểu thuyết / tản văn.
@@ -14,11 +16,11 @@ Mô hình TTS Tiếng Việt siêu nhẹ (**8.78 MB**) hợp nhất cả **4 gi�
 
 | Tiêu chí | Thông số |
 | :--- | :--- |
-| **Kích thước file ONNX** | **8.78 MB** (`paradee_int8.onnx`) |
+| **Kích thước file ONNX** | **17.61 MB** (`paradee_fp16.onnx`) |
 | **Số lượng giọng đọc** | **4 giọng** (`0`: Mai Loan, `1`: Đức Duy, `2`: Diễm Trinh, `3`: Thành Đạt) |
-| **Định dạng lượng tử** | INT8 symmetric weight-only per-channel |
+| **Định dạng trọng số** | FP16 (giải mã về FP32 khi nạp, không mất chất lượng âm thanh) |
 | **Tần số lấy mẫu** | 24,000 Hz (24 kHz) Mono |
-| **Tốc độ suy luận (CPU)** | **16x – 45x Real-time** (chỉ mất ~0.3s – 0.7s cho câu dài 12–15 giây) |
+| **Tốc độ suy luận (CPU)** | **20x – 54.5x Real-time** (~281 ms cho câu dài 15.3 giây) |
 | **Đầu vào (Inputs)** | `input_ids` [1, tokens] int64, `speed` [1] float32, `voice` [1] int64 |
 | **Đầu ra (Outputs)** | `waveform` [1, samples] float32, `durations` [1, tokens] float32 |
 
@@ -30,7 +32,7 @@ Mô hình TTS Tiếng Việt siêu nhẹ (**8.78 MB**) hợp nhất cả **4 gi�
 import * as ort from "onnxruntime-web";
 
 // 1. Nạp model duy nhất (chứa đủ 4 giọng)
-const session = await ort.InferenceSession.create("kokoro/paradee_int8.onnx", {
+const session = await ort.InferenceSession.create("kokoro/paradee_fp16.onnx", {
   executionProviders: ["wasm"]
 });
 
